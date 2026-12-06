@@ -1,0 +1,7 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796320051
+CameraController.cs::CSharpScript::1879426335919787915::1796319511::0::1::::<>Camera3D<><>0<>0<><>::
+Main3D.tscn::PackedScene::-1::1796319161::0::1::::<><><>0<>0<><>::res://Startup.glb<>res://CameraController.cs
+Player3D.cs::CSharpScript::1683699057210874506::1796315674::0::1::::<>CharacterBody3D<><>0<>0<><>::
+README.md::TextFile::-1::1796320022::0::1::::<><><>0<>0<><>::
+Startup.glb::PackedScene::756808845490821378::1796320051::1796320072::1::::<><><>0<>0<>f821c186fb39b298a05c5d892e824e30<>res://.godot/imported/Startup.glb-0526deca74e4771b52d4cba8f939367e.scn::
